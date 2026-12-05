@@ -1,84 +1,39 @@
-# 🐹 Suresh Krishnan V – Backend Engineer (Golang Developer)
+# Suresh Krishnan V
 
-Hi, I’m **Suresh**, a backend engineer with strong expertise in **Golang** and **infrastructure systems**.  
-I focus on building **scalable, high-performance backend services**, **observability pipelines**, and **developer productivity tooling**.  
+**Go · Distributed Systems · Kubernetes & CNCF · Observability**
 
----
-
-## 🚀 Technical Expertise
-
-- **Golang**
-  - Concurrency (goroutines, channels, worker pools)
-  - API & microservice design
-  - Code profiling & optimization (`pprof`, `benchstat`)
-  - CLI tooling (`cobra`, `urfave/cli`, `sqlx`)
-  - Event/log processing & adapters
-  - Testing & benchmarking (`go test`, fuzzing, mocks)
-
-- **Cloud & Infrastructure**
-  - AWS (CloudWatch, STS, S3, Lambda, ECS, EKS)
-  - Kubernetes & Helm
-  - Docker & containerization best practices
-  - CI/CD (GitHub Actions, ArgoCD, GitOps workflows)
-  - Infrastructure automation & IaC (Terraform, Ansible basics)
-
-- **Databases & Caching**
-  - Oracle SQL (plans, tuning, metrics, query observability)
-  - MongoDB & Redis (caching, metrics storage, streaming pipelines)
-  - PostgreSQL basics & SQL performance monitoring
-
-- **Monitoring & Observability**
-  - Metrics pipelines & time-series data
-  - Distributed tracing (OTEL, Jaeger)
-  - Log processing & sensitive data scanning
-  - Service health, dashboards, alerting
-
-- **Systems & Tooling**
-  - Linux power user (Bash, automation, system tuning)
-  - Terminal-first workflow with **LazyVim + tmux + Kitty**
-  - Strong focus on **developer productivity & automation**
+Go, Distributed Systems & Kubernetes Engineer with ~3 years of experience at **Namlabs Technologies (Atatus)**, based in Chennai, India. Building high-throughput telemetry pipelines, distributed observability storage, and multi-cloud Kubernetes platforms.
 
 ---
 
-## 🧠 Current Focus
+### Production Focus
 
-- Deep dive into **Go runtime, scheduler & garbage collector**  
-- Advanced **concurrency design & system profiling**  
-- Building **observability & telemetry tooling** for modern cloud-native apps  
-- Exploring **scalable event-driven architectures**  
+- **Go Telemetry & Streaming** — High-throughput Go ingestion pipelines, concurrent multi-region AWS CloudWatch polling (94 services, Redis caching & distributed locking), zero-loss NSQ-to-S3 archiver/replay, and unified ClickHouse batching across 16 consumers.
+- **Distributed Observability Storage** — Architected **Atatus Lake** (Rust, S3 Parquet, Apache DataFusion, Arrow Flight, Tantivy, NATS) ingesting 7+ TB/day, speeding up logs, metrics, and traces queries from seconds to milliseconds with multi-tier rollups.
+- **Multi-Cloud Kubernetes & CNCF** — Zero-downtime DigitalOcean-to-AWS EKS migration and production operations across 3 AWS EKS and Azure AKS clusters with Helm, Karpenter, KEDA, External Secrets, and CloudNativePG.
+- **Observability Collectors** — Go collectors for Kubernetes, Oracle DB, and JMX services (Kafka, Cassandra, Tomcat), plus a 9-region Synthetics fleet and GCP Marketplace releases.
 
----
+### Open Source & Public Repos
 
-## 🛠️ My Toolbox
+| Project | Stack | Notes |
+| --- | --- | --- |
+| [bank-vaults/bank-vaults#3460](https://github.com/bank-vaults/bank-vaults/pull/3460) | Go · Kubernetes | Merged — Refactored KV-store interfaces across 25 files to propagate `context.Context` |
+| [thomaspoignant/go-feature-flag#3909](https://github.com/thomaspoignant/go-feature-flag/pull/3909) | Go · GoReleaser | Merged — Configured cryptographic release signing in GoReleaser CI workflows |
+| [lazynet](https://github.com/sureshkrishnan-v/lazynet) | Go | Terminal-based network monitor |
+| [kubePulse](https://github.com/sureshkrishnan-v/kubePulse) | C · Kubernetes | Cluster latency and DNS visibility probe |
 
-- **Languages**: Go, SQL, Bash  
-- **Go Tools**: `pprof`, `benchstat`, `cobra`, `sqlx`, `mockgen`  
-- **Cloud & Infra**: AWS, Docker, Kubernetes, Terraform, GitHub Actions  
-- **Databases**: Oracle, Redis, MongoDB, PostgreSQL  
-- **Workflow**: LazyVim, tmux, Kitty, Git  
+### Core Stack
 
----
-## 📊 GitHub Stats & Activity
+- **Languages:** Go, Rust, SQL, PromQL, JavaScript (Node.js), Python, Bash
+- **Backend & Distributed:** Microservices, gRPC / REST / SSE, Concurrency & Worker Pools, `pprof`, NSQ, NATS, Apache Arrow Flight, Kafka
+- **Storage & Observability:** ClickHouse, Apache Parquet, Apache DataFusion, Tantivy, PostgreSQL, MySQL, Redis, MongoDB, Oracle DB, OpenTelemetry, Prometheus
+- **Cloud & CNCF:** Kubernetes, AWS (EKS, EC2, S3, CloudWatch, IAM), Azure (AKS), GCP, Helm, Karpenter, KEDA, External Secrets, CloudNativePG, Terraform, Docker, GitHub Actions, Linux
 
-<p  >
-  <!-- GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=sureshkrishnan-v&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="160" />
+### Currently Exploring
 
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sureshkrishnan-v&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
-</p>
-
----
-
+- **AI Inference Infrastructure** — LLM serving internals, Prefill vs. Decode, KV-cache memory budgeting, and continuous batching.
+- **Systems Rust & Profiling** — Tokio async runtime, Linux performance diagnostics, and low-allocation telemetry pipelines.
 
 ---
 
-## 📬 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-link)  
-- 🐙 [GitHub](https://github.com/mr-sk-007)  
-- ✍️ Sharing **Go & Cloud-native insights** weekly on LinkedIn  
-
----
-
-> ⚡ Fun fact: My dev setup (LazyVim + tmux + Kitty) is tuned for **speed & focus** – a minimal yet powerful workflow 🚀
+[sureshkrishnanv.online](https://sureshkrishnanv.online) · [Writing](https://sureshkrishnanv.online/blog) · [LinkedIn](https://www.linkedin.com/in/sureshkrishnanv) · [sureshkrishnanv@outlook.com](mailto:sureshkrishnanv@outlook.com)
